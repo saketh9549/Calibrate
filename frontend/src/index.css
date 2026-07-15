@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Anybody:opsz,wdth,wght@10..30,75..125,400..800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base { * { box-sizing: border-box; } body { margin: 0; background: #111508; color: #e1e5cf; font-family: 'Hanken Grotesk', sans-serif; } button, input, textarea { font: inherit; } }
+@keyframes shimmer { from { transform: translateX(0); } to { transform: translateX(300%); } }
+@layer utilities { .lime-glow { box-shadow: 0 0 0 1px rgba(186,246,0,.18), 0 12px 34px rgba(124,58,237,.12); } }

@@ -1,0 +1,3 @@
+export default function MetricCard({ eyebrow, title, value, detail, progress }) {
+  return <article className="border border-line bg-panel p-5"><p className="text-xs font-semibold uppercase tracking-[0.12em] text-muted">{eyebrow}</p><div className="mt-7 flex items-end justify-between gap-4"><h3 className="font-display text-xl font-semibold tracking-[-0.02em] text-mist">{title}</h3><span className="font-display text-3xl font-bold tracking-[-0.04em] text-lime">{value}</span></div><div className="mt-5 h-1 bg-panel-high"><div className="h-full bg-lime" style={{ width: `${progress}%` }} /></div><p className="mt-4 text-sm text-muted">{detail}</p></article>
+}
